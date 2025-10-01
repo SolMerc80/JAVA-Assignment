@@ -1,0 +1,2 @@
+Alice - Deposited: 1500.0
+Bob - Deposited: 200.0
